@@ -1,1 +1,1 @@
-# buiu-aula-1
+# Gerador-de-senha-2026
